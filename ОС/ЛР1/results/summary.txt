@@ -1,0 +1,17 @@
+first 1 run(s) dropped, CI 95%, times in seconds per run
+config             N      mean       sd    CI low   CI high   median  N need    user     sys     vctx  ivctx  minflt
+rw cache x1       19     0.533    0.014     0.526     0.540    0.530       2   0.147   0.378        2      2     160
+rw nocache x1     19   152.017    3.592   150.286   153.749  151.310       1   1.621  12.212  1324261      5     161
+mmap cache x20    19     0.399    0.018     0.390     0.408    0.400       4   0.334   0.058        2      2   54559
+mmap nocache x20  19     0.607    0.118     0.550     0.664    0.580      67   0.373   0.093       55      2   54559
+
+rw: nocache/cache = 285.13x, CI overlap = False, Welch p = 6.4e-31
+mmap: nocache/cache = 1.52x, CI overlap = False, Welch p = 3.6e-07
+
+noise.csv:
+  quiet   N=5 mean=0.540 sd=0.007 CI=[0.531; 0.549] invol_ctx=3
+  loaded  N=5 mean=2.150 sd=0.266 CI=[1.819; 2.481] invol_ctx=410
+
+overhead.csv:
+  plain   N=5 mean=0.540 sd=0.007 CI=[0.531; 0.549] invol_ctx=3
+  strace  N=5 mean=175.116 sd=1.899 CI=[172.759; 177.473] invol_ctx=41
