@@ -5,10 +5,10 @@ __pycache__/
 .env
 .idea/
 .ipynb_checkpoints/
-projects/**/data/
-projects/**/results/vehicles_clean.csv
-projects/**/results/excluded*.csv
-projects/**/results/split*.csv
-projects/**/results/test_predictions.csv
-projects/**/results/errors.csv
-projects/**/results/price*.csv
+**/data/
+**/results/vehicles_clean.csv
+**/results/excluded*.csv
+**/results/split*.csv
+**/results/test_predictions.csv
+**/results/errors.csv
+**/results/price*.csv
