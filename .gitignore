@@ -3,3 +3,12 @@ __pycache__/
 *.pyc
 .venv/
 .env
+.idea/
+.ipynb_checkpoints/
+projects/**/data/
+projects/**/results/vehicles_clean.csv
+projects/**/results/excluded*.csv
+projects/**/results/split*.csv
+projects/**/results/test_predictions.csv
+projects/**/results/errors.csv
+projects/**/results/price*.csv

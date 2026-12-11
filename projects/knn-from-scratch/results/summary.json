@@ -1,0 +1,74 @@
+{
+  "seed": 421,
+  "k_values": [
+    3,
+    5,
+    10,
+    15
+  ],
+  "distances": [
+    "euclidean",
+    "manhattan",
+    "chebyshev"
+  ],
+  "experiments": [
+    {
+      "dataset": "wine",
+      "task": "classification",
+      "data_quality": {
+        "rows": 178,
+        "features": 13,
+        "missing": 0,
+        "duplicate_rows": 0
+      },
+      "split_sizes": {
+        "train": 106,
+        "val": 36,
+        "test": 36
+      },
+      "best_k": 15,
+      "best_distance": "euclidean",
+      "selection_metric": "f1_macro",
+      "validation_metrics": {
+        "accuracy": 0.9722222222222222,
+        "precision_macro": 0.9666666666666667,
+        "recall_macro": 0.9777777777777779,
+        "f1_macro": 0.9709618874773142
+      },
+      "test_metrics": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0
+      }
+    },
+    {
+      "dataset": "diabetes",
+      "task": "regression",
+      "data_quality": {
+        "rows": 442,
+        "features": 10,
+        "missing": 0,
+        "duplicate_rows": 0
+      },
+      "split_sizes": {
+        "train": 265,
+        "val": 88,
+        "test": 89
+      },
+      "best_k": 15,
+      "best_distance": "chebyshev",
+      "selection_metric": "mse",
+      "validation_metrics": {
+        "mae": 42.61969696969697,
+        "mse": 2761.5751515151514,
+        "r2": 0.36140680725311136
+      },
+      "test_metrics": {
+        "mae": 48.751310861423214,
+        "mse": 3514.4226217228465,
+        "r2": 0.3855012626795532
+      }
+    }
+  ]
+}

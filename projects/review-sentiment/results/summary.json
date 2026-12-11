@@ -1,0 +1,74 @@
+{
+  "source_url": "https://raw.githubusercontent.com/sismetanin/rureviews/2f6e61d30dc6c58ba47dce72e5803e1f0a3f38a7/women-clothing-accessories.3-class.balanced.csv",
+  "source_sha256": "db226708d966a1506560136ef85b33ea326eaf6119465d4b1edb5bf9395330fd",
+  "seed": 42,
+  "audit": {
+    "raw_rows": 90000,
+    "raw_columns": 2,
+    "raw_balance": {
+      "negative": 30000,
+      "neutral": 30000,
+      "positive": 30000
+    },
+    "empty_raw": 1,
+    "exact_duplicates": 2250,
+    "empty_after_cleaning": 96,
+    "conflicting_rows": 2677,
+    "normalized_duplicates": 1231,
+    "available_balance": {
+      "positive": 28302,
+      "negative": 27774,
+      "neutral": 27669
+    },
+    "sample_rows": 9000,
+    "sample_balance": {
+      "positive": 3000,
+      "negative": 3000,
+      "neutral": 3000
+    }
+  },
+  "train_rows": 7200,
+  "test_rows": 1800,
+  "best_model_by_train_cv": "MultinomialNB",
+  "cv": [
+    {
+      "model": "LogisticRegression",
+      "macro_f1_mean": 0.7047172971583276,
+      "macro_f1_std": 0.009269978288965492,
+      "fold_scores": [
+        0.6995596279177155,
+        0.6968583359279682,
+        0.7177339276292992
+      ]
+    },
+    {
+      "model": "MultinomialNB",
+      "macro_f1_mean": 0.7049140984609529,
+      "macro_f1_std": 0.008364908823805906,
+      "fold_scores": [
+        0.6971693791569077,
+        0.7010422963363828,
+        0.7165306198895683
+      ]
+    }
+  ],
+  "test_metrics": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.71,
+      "precision_macro": 0.710097837555694,
+      "recall_macro": 0.71,
+      "macro_f1": 0.7099791112342593
+    },
+    {
+      "model": "MultinomialNB",
+      "accuracy": 0.7072222222222222,
+      "precision_macro": 0.7085525299907222,
+      "recall_macro": 0.7072222222222222,
+      "macro_f1": 0.707778910777864
+    }
+  ],
+  "errors": 527,
+  "vocabulary_size": 15474,
+  "train_test_text_overlap": 0
+}

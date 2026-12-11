@@ -1,0 +1,27 @@
+﻿,Тип,Заполнено,Пропуски,"Пропуски, %"
+id,int64,426880,0,0.0
+url,str,426880,0,0.0
+region,str,426880,0,0.0
+region_url,str,426880,0,0.0
+price,int64,426880,0,0.0
+year,float64,425675,1205,0.28
+manufacturer,str,409234,17646,4.13
+model,str,421603,5277,1.24
+condition,str,252776,174104,40.79
+cylinders,str,249202,177678,41.62
+fuel,str,423867,3013,0.71
+odometer,float64,422480,4400,1.03
+title_status,str,418638,8242,1.93
+transmission,str,424324,2556,0.6
+VIN,str,265838,161042,37.73
+drive,str,296313,130567,30.59
+size,str,120519,306361,71.77
+type,str,334022,92858,21.75
+paint_color,str,296677,130203,30.5
+image_url,str,426812,68,0.02
+description,str,426810,70,0.02
+county,float64,0,426880,100.0
+state,str,426880,0,0.0
+lat,float64,420331,6549,1.53
+long,float64,420331,6549,1.53
+posting_date,str,426812,68,0.02

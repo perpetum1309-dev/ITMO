@@ -1,0 +1,112 @@
+{
+  "raw_rows": 426880,
+  "raw_columns": 26,
+  "exact_duplicates": 0,
+  "repeated_ad_ids": 0,
+  "numeric_conversion_failures": {
+    "price": 0,
+    "year": 0,
+    "odometer": 0,
+    "lat": 0,
+    "long": 0
+  },
+  "invalid_dates": 0,
+  "date_min": "2021-04-04 07:00:25+00:00",
+  "date_max": "2021-05-05 04:24:09+00:00",
+  "invalid_year": 0,
+  "negative_odometer": 0,
+  "invalid_lat": 0,
+  "invalid_long": 0,
+  "excluded_price": 32895,
+  "rows_with_repeated_vin": 171971,
+  "unknown_categories": {
+    "region": 0,
+    "manufacturer": 16185,
+    "model": 4704,
+    "condition": 151389,
+    "cylinders": 160410,
+    "fuel": 2594,
+    "title_status": 7734,
+    "transmission": 1823,
+    "drive": 120254,
+    "size": 282933,
+    "type": 85932,
+    "paint_color": 117149,
+    "state": 0
+  },
+  "missing_numeric": {
+    "price": 0,
+    "year": 1173,
+    "odometer": 2290,
+    "lat": 3489,
+    "long": 3489
+  },
+  "dropped_columns": [
+    "url",
+    "region_url",
+    "image_url",
+    "description",
+    "county"
+  ],
+  "clean_rows": 393985,
+  "clean_columns": 31,
+  "missing_after": {
+    "id": 0,
+    "region": 0,
+    "price": 0,
+    "year": 1173,
+    "manufacturer": 0,
+    "model": 0,
+    "condition": 0,
+    "cylinders": 0,
+    "fuel": 0,
+    "odometer": 2290,
+    "title_status": 0,
+    "transmission": 0,
+    "VIN": 152158,
+    "drive": 0,
+    "size": 0,
+    "type": 0,
+    "paint_color": 0,
+    "state": 0,
+    "lat": 3489,
+    "long": 3489,
+    "posting_date": 62,
+    "source_row_id": 0,
+    "category_missing_count": 0,
+    "has_description": 0,
+    "description_length": 0,
+    "model_age_years": 1173,
+    "posting_month": 62,
+    "vin_repeated": 0,
+    "price_iqr_flag": 0,
+    "year_iqr_flag": 0,
+    "odometer_iqr_flag": 0
+  },
+  "iqr": [
+    {
+      "column": "price",
+      "q1": 7000.0,
+      "q3": 27590.0,
+      "lower": -23885.0,
+      "upper": 58475.0,
+      "flagged": 7779
+    },
+    {
+      "column": "year",
+      "q1": 2008.0,
+      "q3": 2017.0,
+      "lower": 1994.5,
+      "upper": 2030.5,
+      "flagged": 15593
+    },
+    {
+      "column": "odometer",
+      "q1": 38000.0,
+      "q3": 135334.0,
+      "lower": -108001.0,
+      "upper": 281335.0,
+      "flagged": 3875
+    }
+  ]
+}

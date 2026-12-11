@@ -1,0 +1,148 @@
+{
+  "rows": 393985,
+  "split": [
+    {
+      "part": "train",
+      "rows": 235439,
+      "groups": 155043
+    },
+    {
+      "part": "validation",
+      "rows": 79433,
+      "groups": 51682
+    },
+    {
+      "part": "test",
+      "rows": 79113,
+      "groups": 51682
+    }
+  ],
+  "best_model": "HistGB_log",
+  "validation": [
+    {
+      "model": "HistGB_log",
+      "mae": 108155.69621741431,
+      "rmse": 17522834.64407363,
+      "median_ae": 2530.4918794264304,
+      "p90_ae": 10570.75706081211,
+      "mae_log": 0.35244940088631527,
+      "r2": -4.3128880743426024e-05
+    },
+    {
+      "model": "Ridge_log",
+      "mae": 111334.36305859787,
+      "rmse": 17522838.345272675,
+      "median_ae": 4898.294326653126,
+      "p90_ae": 17884.848471868656,
+      "mae_log": 0.5943347373478438,
+      "r2": -4.3551341964320756e-05
+    },
+    {
+      "model": "Median",
+      "mae": 114778.93736859995,
+      "rmse": 17522785.476719808,
+      "median_ae": 9005.0,
+      "p90_ae": 22990.0,
+      "mae_log": 0.8196402817285032,
+      "r2": -3.751684292274682e-05
+    }
+  ],
+  "test": [
+    {
+      "model": "HistGB_log",
+      "mae": 22648.034793116247,
+      "rmse": 4416061.033643173,
+      "median_ae": 2621.744056960104,
+      "p90_ae": 10893.271831754008,
+      "mae_log": 0.3600023054723462,
+      "r2": -3.7075985982237825e-05
+    },
+    {
+      "model": "Median",
+      "mae": 29517.296676905185,
+      "rmse": 4416034.018664565,
+      "median_ae": 9200.0,
+      "p90_ae": 23990.0,
+      "mae_log": 0.8403571233745538,
+      "r2": -2.484069422536983e-05
+    }
+  ],
+  "central_diagnostic": [
+    {
+      "model": "HistGB_log",
+      "lower": 155.0,
+      "upper": 68777.0,
+      "rows": 77401,
+      "coverage": 0.9783600672455854,
+      "mae": 4374.033495338874,
+      "rmse": 6867.231784743702,
+      "median_ae": 2588.7467499060804,
+      "p90_ae": 10430.468251815635,
+      "mae_log": 0.3169718657662667,
+      "r2": 0.74633512552741
+    },
+    {
+      "model": "Median",
+      "lower": 155.0,
+      "upper": 68777.0,
+      "rows": 77401,
+      "coverage": 0.9783600672455854,
+      "mae": 10965.452629810985,
+      "rmse": 14105.149962003748,
+      "median_ae": 9005.0,
+      "p90_ae": 23590.0,
+      "mae_log": 0.7632443391207886,
+      "r2": -0.07016892785529949
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "year",
+      "increase_log_mae": 0.24758574564155905,
+      "std": 0.0022647240100347465
+    },
+    {
+      "feature": "odometer",
+      "increase_log_mae": 0.10738388033639726,
+      "std": 0.0025686307655804763
+    },
+    {
+      "feature": "manufacturer",
+      "increase_log_mae": 0.0526272157343447,
+      "std": 0.0005621469025071102
+    },
+    {
+      "feature": "cylinders",
+      "increase_log_mae": 0.04855466090918292,
+      "std": 0.00039851250840167163
+    },
+    {
+      "feature": "description_length",
+      "increase_log_mae": 0.0431069482091207,
+      "std": 0.0017937530550606873
+    }
+  ],
+  "test_group_overlap": 0,
+  "features": [
+    "year",
+    "odometer",
+    "lat",
+    "long",
+    "description_length",
+    "posting_month",
+    "region",
+    "manufacturer",
+    "model",
+    "condition",
+    "cylinders",
+    "fuel",
+    "title_status",
+    "transmission",
+    "drive",
+    "size",
+    "type",
+    "paint_color",
+    "state"
+  ],
+  "seed": 42
+}

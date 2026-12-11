@@ -1,0 +1,59 @@
+{
+  "rows": 393985,
+  "independent_groups_for_tests": 258407,
+  "normality": [
+    {
+      "feature": "price",
+      "n": 5000,
+      "W": 0.0030512178111678726,
+      "p_value": 8.836024044929858e-96,
+      "skewness": 70.71064290870726,
+      "reject_normal": true
+    },
+    {
+      "feature": "log1p_price",
+      "n": 5000,
+      "W": 0.8355377956000549,
+      "p_value": 5.976484957414641e-58,
+      "skewness": -2.087262815046523,
+      "reject_normal": true
+    },
+    {
+      "feature": "log1p_odometer",
+      "n": 4972,
+      "W": 0.5776034490982136,
+      "p_value": 2.0570662875756897e-76,
+      "skewness": -4.19218161180527,
+      "reject_normal": true
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "Связь цены и модельного года",
+      "test": "Spearman",
+      "n": 257762,
+      "statistic": 0.5648053876861635,
+      "p_value": 0.0,
+      "p_adjusted": 0.0,
+      "reject_null": true
+    },
+    {
+      "hypothesis": "Связь цены и пробега",
+      "test": "Spearman",
+      "n": 256552,
+      "statistic": -0.49605129371194134,
+      "p_value": 0.0,
+      "p_adjusted": 0.0,
+      "reject_null": true
+    },
+    {
+      "hypothesis": "Различия цен по состоянию",
+      "test": "Kruskal",
+      "n": 155049,
+      "statistic": 14996.930521914144,
+      "p_value": 0.0,
+      "p_adjusted": 0.0,
+      "reject_null": true
+    }
+  ]
+}
